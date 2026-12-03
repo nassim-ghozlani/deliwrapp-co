@@ -6,7 +6,7 @@
 
 - Bouton **🕵️ Le parloir** en haut à droite de la page, et bouton flottant en bas à droite de chaque écran.
 - Section **« Frère Turing vous attend au parloir »** sur la page d'accueil.
-- Lien direct : `<url-du-site>/#interrogatoire` ouvre le parloir directement.
+- Lien direct : `https://nassim-ghozlani.github.io/deliwrapp-co/#interrogatoire` ouvre le parloir directement.
 
 ## Le principe
 
