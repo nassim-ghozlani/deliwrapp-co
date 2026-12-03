@@ -1,0 +1,13 @@
+{
+  "name": "deliwrapp-co",
+  "version": "1.0.0",
+  "description": "Deliwrapp & Co — site vitrine + Frère Turing, chatbot détecteur d'IA (Nuit de l'Info, défi « To IA or not to BE »)",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "simulate": "node tests/simulate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
